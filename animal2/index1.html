@@ -1,0 +1,245 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>农场动物（二）｜课后复习与作业</title><style>
+:root{--brown:#653516;--blue:#c7eeff;--yellow:#ffdc68;--cream:#fff9e8;--line:#f5d49c;--orange:#ff922a}
+*{box-sizing:border-box}body{margin:0;background:#dcf6ff;color:var(--brown);font-family:'Microsoft YaHei','PingFang SC',system-ui,sans-serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:4px solid #1678df;outline-offset:3px}.wrap{max-width:1240px;margin:auto;padding:0 16px 44px}.mast{height:205px;background:linear-gradient(180deg,#0000 65%,#d6f6ff 100%),url('assets/images/header.jpg') center 42%/cover;display:flex;align-items:center;justify-content:center;border-radius:0 0 28px 28px}.mast h1{margin:0;background:#fff4d5ed;border:4px solid #e3a35c;border-radius:28px;padding:12px 34px;color:#7b3914;text-shadow:1px 2px white;font-size:clamp(29px,4.6vw,48px);box-shadow:0 5px 0 #cf9a4a}.main-tabs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 auto 14px;max-width:1000px}.main-tab{min-height:92px;border-radius:28px;background:#eaf9ff;border:3px solid #a7ddf7;font-size:clamp(20px,3.1vw,30px);font-weight:900;color:#613112;box-shadow:0 5px 0 #b6dff2}.main-tab.selected{background:#ffe08b;border-color:#ffae2c;box-shadow:0 5px 0 #ecac3b}.main-tab .symbol{font-size:36px;vertical-align:middle;margin-right:12px}.subtabs{display:flex;gap:12px;overflow-x:auto;padding:10px 2px 15px;scrollbar-width:thin}.tile{flex:1 0 145px;min-height:138px;border:3px solid #d4ebfa;background:#f9fdff;border-radius:25px;color:#653516;box-shadow:0 5px 0 #b7dfef;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:12px}.tile.selected{background:#fff1bb;border-color:#f7ad30;box-shadow:0 5px 0 #dca147}.tile .em{font-size:50px}.tiletext{font-weight:800;font-size:17px;text-align:center}.panel{background:var(--cream);border:4px solid #f5dba9;border-radius:34px;padding:22px;margin-top:7px;box-shadow:0 7px 0 #c8e8f4}.panel-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:8px}.panel-head h2{margin:0;font-size:clamp(24px,3vw,33px)}.hint{color:#795e4a;line-height:1.7;font-size:16px}.action,.back,.number{border:2px solid #f1b34e;background:#ff9b29;color:white;border-radius:22px;font-weight:850;padding:12px 20px;min-height:52px}.action.secondary,.back{background:#fff3ce;color:#805018}.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:16px 0}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px;margin:20px 0}.animal{background:white;border:3px solid #ffdf91;border-radius:22px;padding:9px;overflow:hidden;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}.animal img{display:block;width:100%;height:180px;object-fit:cover;border-radius:13px}.animal strong{font-size:19px;color:#633916}.animal.good{border-color:#37b06e;background:#eaffec}.animal.bad{border-color:#ef8171;background:#fff0eb}.question{text-align:center;font-size:clamp(21px,3vw,28px);font-weight:850;margin:12px auto}.feedback{min-height:36px;text-align:center;font-size:20px;font-weight:bold;color:#278357}.numbers{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin:20px 0}.number{font-size:27px;min-width:66px;min-height:66px;background:#fff6d7;color:#8c4819}.number:hover,.animal:hover{border-color:#ff9d35}.bigscene{width:100%;display:block;max-height:610px;object-fit:contain;margin:15px auto;border-radius:18px;background:white}.videogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:15px 0}.videoitem{border:2px solid #f2d79c;background:#fffdf5;border-radius:23px;padding:16px;text-align:center}.videoitem video{width:100%;aspect-ratio:16/9;border-radius:15px;background:#e4f5fa}.videoitem h3{font-size:24px}.missing,.small{font-size:13px;color:#917b61}.taskrow{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}.likechosen{font-size:25px;text-align:center;min-height:40px}.footer{text-align:center;margin:24px auto;color:#668391;font-size:13px}@media(max-width:760px){.mast{height:160px}.main-tab{min-height:80px}.main-tab .symbol{display:block;margin:0}.tile{flex-basis:118px;min-height:110px}.tile .em{font-size:37px}.tiletext{font-size:14px}.panel{padding:12px;border-radius:23px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.animal img{height:160px}.videogrid{grid-template-columns:1fr}.wrap{padding:0 9px 35px}}@media(min-width:761px) and (max-width:1050px){.cards{grid-template-columns:repeat(3,1fr)}}
+
+.return-home{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:14px 0 12px;padding:11px 19px;border-radius:999px;background:#fff9e8;border:2px solid #e5b768;color:#74451e;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 3px 9px #00000012}.return-home:hover,.return-home:focus-visible{background:#ffe7a6;outline-offset:3px}
+
+/* 第一天：判断机器人说得对不对——单张图片独立居中，避免五列网格挤压 */
+.single-animal-card{display:flex;justify-content:center;align-items:center;margin:18px auto;max-width:100%}
+.single-animal-card .animal{width:min(100%,260px);min-width:0;flex:none}
+.single-animal-card .animal img{width:100%;height:220px;object-fit:contain;background:#fff;border-radius:13px}
+@media(max-width:760px){.single-animal-card .animal{width:min(100%,230px)}.single-animal-card .animal img{height:190px}}
+
+/* 判断题：用手势表达肯定/否定，避免叉号的文化歧义 */
+.judgment-choices{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:20px 0}
+.judgment-choices .judgment-button{width:142px;min-height:132px;border:3px solid #d4dfcc;border-radius:25px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;box-shadow:0 5px 0 #dce5dc}
+.judgment-choices .judgment-button .gesture{font-size:82px;line-height:1.15}
+.judgment-choices .judgment-button .judgment-label{font-size:14px;font-weight:850}
+.judgment-choices .judgment-button[data-yes="yes"]{background:#e6f7e9;border-color:#73c88e}
+.judgment-choices .judgment-button[data-yes="no"]{background:#fff0e2;border-color:#e6ac80}
+.judgment-choices .judgment-button:focus-visible{outline:4px solid #1678df;outline-offset:3px}
+</style></head><body><main class="wrap"><a class="return-home" href="../index.html" aria-label="返回中文启蒙小课堂总页面">🏠 返回中文启蒙小课堂</a><header class="mast"><h1>🐷 农场动物（二） 🐰</h1></header><nav class="main-tabs" aria-label="学习类别"><button class="main-tab selected" data-section="study"><span class="symbol">📖</span>课后复习</button><button class="main-tab" data-section="homework"><span class="symbol">✏️</span>课后作业</button></nav><nav class="subtabs" id="tileMenu" aria-label="学习项目"></nav><section class="panel" id="activity"><div class="panel-head"><h2 id="activityTitle">认识五种小动物</h2><button class="back" id="readInstruction">🔊 听说明</button></div><p id="activityDesc" class="hint"></p><div id="activityBody"></div></section><footer class="footer"></footer></main>
+<script src="audio/tts-manifest.js"></script>
+<script>
+'use strict';
+const A=[{id:'pig',name:'小猪',n:3,call:'哼哼'},{id:'cow',name:'小牛',n:2,call:'哞哞'},{id:'sheep',name:'小羊',n:4,call:'咩咩'},{id:'horse',name:'小马',n:1,call:'嘶嘶'},{id:'rabbit',name:'小兔子',n:2,call:''}];
+const IMG='assets/images/',CALL='assets/audio/animal-sounds/';const $=s=>document.querySelector(s);let section='study',active='',audio=null,quiz=null,score=0;const rand=a=>a[Math.floor(Math.random()*a.length)];const shuffled=a=>[...a].sort(()=>Math.random()-.5);const safe=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function speakChinese(text){farmSpeak(text)} function say(t){speakChinese(t)}
+function play(path,text){if(audio){audio.pause();audio=null}if(!path){if(text)say(text);return}let a=new Audio(path);audio=a;a.play().catch(()=>{if(text)say(text)})}
+function speech(cat,file,text){if(audio){audio.pause();audio=null}if(text)say(text)}
+function view(name){ /* all activities remain on the same page */ }
+const STUDY=[['认识五种小动物','🐷','看图、听名称、练习“这是……”','learn'],['听叫声猜动物','🔊','听一听，是谁在叫？','sounds'],['小动物在做什么？','🎬','看视频：小马在跑，小兔子在跳','moves'],['农场数一数','🔢','看大图，自己选择数字','count'],['我喜欢……','💗','选择喜欢的小动物，说完整句子','like']];
+const HOMEWORK=[['第一天｜认识新朋友','🌟','听名称随机找动物、纠正机器人','day1'],['第二天｜农场找一找','🌳','在大场景找动物、观察特征、复习跑和跳','day2'],['第三天｜农场大聚会','🎈','看大图数动物、说“我喜欢……”','day3']];
+const INFO={learn:['认识五种小动物','点击动物图片听名称，试着说“这是……”'],sounds:['听叫声猜动物','先听声音，再点击对应的小动物；下一题会换动物'],moves:['小动物在做什么？','观看自己放入的视频，学习“小马在跑”“小兔子在跳”'],count:['农场数一数','看一张完整的农场大图，听题目，点击数字作答'],like:['我喜欢……','选择喜欢的小动物，练习说完整句子'],day1:['第一天｜认识新朋友','随机听名称找动物；机器人有时会认错'],day2:['第二天｜农场找一找','在农场大图中找动物、观察身体部位、复习动作'],day3:['第三天｜农场大聚会','看完整农场图数一数，再说说你喜欢谁']};
+function menu(which){section=which;document.querySelectorAll('[data-section]').forEach(b=>{b.classList.toggle('selected',b.dataset.section===which);b.setAttribute('aria-selected',b.dataset.section===which?'true':'false')});
+ const items=which==='study'?STUDY:HOMEWORK;
+ $('#tileMenu').innerHTML=items.map(([name,em,desc,id],i)=>`<button class="tile ${i===0?'selected':''}" data-open="${id}" title="${name}" aria-label="${name}"><span class="em">${em}</span><span class="tiletext">${which==='homework'?name.split('｜')[0]:name}</span></button>`).join('');
+ openActivity(items[0][3]);}
+function openActivity(id){active=id;score=0;document.querySelectorAll('[data-open]').forEach(b=>{b.classList.toggle('selected',b.dataset.open===id);b.setAttribute('aria-pressed',b.dataset.open===id?'true':'false')});
+ $('#activityTitle').textContent=INFO[id][0];$('#activityDesc').textContent=INFO[id][1];const b=$('#activityBody');b.innerHTML='';({learn,moves,sounds,count,like,day1,day2,day3})[id](b)}
+function card(a,cls='animal'){return `<button class="${cls}" data-id="${a.id}"><img src="${IMG+a.id}.jpg" alt="${a.name}"><strong>${a.name}</strong></button>`}
+function cards(b,items,fn){b.querySelectorAll('[data-id]').forEach(x=>x.addEventListener('click',()=>fn(A.find(a=>a.id===x.dataset.id),x)))}
+function btn(t,fn,cls='action'){const x=document.createElement('button');x.className=cls;x.textContent=t;x.onclick=fn;return x}
+function learn(b){b.innerHTML=`<p class="question">点击小动物，听一听，说一说</p><div class="cards">${A.map(a=>card(a)).join('')}</div><div class="feedback" id="fb">请选择一只小动物</div>`;cards(b,A,a=>{speech('animals',a.id,a.name);$('#fb').textContent='这是'+a.name+'。';});b.append(btn('🔊 听完整句子',()=>{let a=A.find(x=>$('#fb').textContent.includes(x.name))||A[0];speech('sentences',a.id+'-sentence','这是'+a.name)}))}
+function sounds(b){
+ const list=A.filter(a=>a.id!=='rabbit');let target=null,done=false,bag=[];
+ const next=()=>{
+  if(audio){audio.pause();audio=null}
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  if(!bag.length)bag=shuffled(list);
+  target=bag.pop();done=false;
+  b.innerHTML=`<div class="question">听一听，是谁在叫呀？</div>
+   <div class="actions"><button class="action" id="hear">🔊 播放动物叫声</button><button class="action secondary" id="nextSound">➡️ 下一题</button></div>
+   <div class="cards">${shuffled(list).map(a=>card(a)).join('')}</div>
+   <div class="feedback" id="fb" role="status" aria-live="polite">点击喇叭听声音，再选择动物</div>
+   `;
+  const hear=()=>{
+   if('speechSynthesis' in window)speechSynthesis.cancel();
+   if(audio){audio.pause();audio.currentTime=0}
+   let a=new Audio(CALL+target.id+'.mp3');audio=a;
+   a.play().catch(()=>{$('#fb').textContent='暂时无法播放声音，请稍后再试。'});
+  };
+  $('#hear').onclick=hear;
+  $('#nextSound').onclick=next;
+  cards(b,list,(a,x)=>{
+   if(done)return;
+   if(audio){audio.pause();audio=null}
+   if(a.id===target.id){
+    done=true;x.classList.add('good');
+    const message='答对了！这是'+target.name+'！';
+    $('#fb').textContent=message;
+    say(message);
+   }else{
+    x.classList.add('bad');
+    const message='再听一听，猜猜是谁呀！';
+    $('#fb').textContent=message;
+    say(message);
+   }
+  });
+ };
+ next();
+}
+function moves(b){b.innerHTML=`<div class="videogrid"><article class="videoitem"><h3>🐴 小马在跑</h3><video controls playsinline preload="metadata" src="assets/video/horse-running.mp4"></video><div class="actions"><button class="action" data-sentence="horse">🔊 小马在跑</button></div></article><article class="videoitem"><h3>🐰 小兔子在跳</h3><video controls playsinline preload="metadata" src="assets/video/rabbit-jumping.mp4"></video><div class="actions"><button class="action" data-sentence="rabbit">🔊 小兔子在跳</button></div></article></div>`;b.querySelectorAll('[data-sentence]').forEach(x=>x.onclick=()=>{let h=x.dataset.sentence==='horse';speech('sentences',h?'run':'jump',h?'小马在跑':'小兔子在跳')})}
+function counting(b,options={}){let prev=null,done=false;const next=()=>{const target=rand(A.filter(a=>!prev||a.id!==prev.id));prev=target;done=false;b.innerHTML=`<img class="bigscene" src="${IMG}farm-count.jpg" alt="农场里有三只小猪、两只小牛、四只小羊、一匹小马和两只小兔子"><div class="taskrow"><div class="question" id="question">有几${target.id==='horse'?'匹':'只'}${target.name}？</div><button class="back" id="hearQuestion">🔊 听题目</button></div><div class="numbers">${[1,2,3,4,5].map(n=>`<button class="number" data-num="${n}">${n}</button>`).join('')}</div><div class="feedback" id="fb">请点击一个数字</div><div class="actions"><button class="action" id="next">下一题 →</button></div>`;$('#hearQuestion').onclick=()=>speech('questions','count-'+target.id,$('#question').textContent);$('#next').onclick=next;b.querySelectorAll('[data-num]').forEach(x=>x.onclick=()=>{if(done)return;let n=Number(x.dataset.num);if(n===target.n){done=true;const message='答对了！有'+['零','一','两','三','四','五'][target.n]+(target.id==='horse'?'匹':'只')+target.name+'！';$('#fb').textContent=message;speech('feedback','count-right-'+target.id,message)}else{const message='不对哦！再试一次吧！';$('#fb').textContent=message;speech('feedback','count-try-again',message)}})};next()}
+function count(b){counting(b)}
+function like(b){b.innerHTML=`<p class="question">你喜欢哪个小动物？</p><div class="cards">${A.map(a=>card(a)).join('')}</div><div class="likechosen" id="liked">点击喜欢的小动物</div><div class="actions"><button class="action secondary" id="listenLike">🔊 听“我喜欢……”</button></div>`;let current=null;cards(b,A,a=>{current=a;$('#liked').textContent='我喜欢'+a.name+'。';speech('sentences','like-'+a.id,'我喜欢'+a.name)});$('#listenLike').onclick=()=>{if(current)speech('sentences','like-'+current.id,'我喜欢'+current.name);else speech('questions','favorite','你最喜欢哪个小动物？')}}
+function day1(b){let target=null,mode=0,done=false;const next=()=>{target=rand(A.filter(a=>!target||a.id!==target.id));done=false;mode=Math.random()<.42?2:1;let guess=Math.random()<.5?target:rand(A.filter(a=>a.id!==target.id));b.innerHTML=`<div class="question">${mode===2?'机器人说：“这是'+guess.name+'。”对吗？':'听一听，找到正确的小动物'}</div><div class="actions"><button class="action" id="read">🔊 听题目</button></div>${mode===2?`<div class="single-animal-card">${card(target)}</div><div class="judgment-choices"><button class="judgment-button" data-yes="yes" aria-label="对"><span class="gesture" aria-hidden="true">👍</span><span class="judgment-label">对</span></button><button class="judgment-button" data-yes="no" aria-label="不对"><span class="gesture" aria-hidden="true">👎</span><span class="judgment-label">不对</span></button></div>`:`<div class="cards">${shuffled(A).map(a=>card(a)).join('')}</div>`}<div class="feedback" id="fb"></div><div class="actions"><button class="action secondary" id="next">下一题 →</button></div>`;$('#read').onclick=()=>mode===2?say('这是'+guess.name+'，对吗？'):speech('questions','find-'+target.id,'请找到'+target.name);$('#next').onclick=next;if(mode===2){b.querySelectorAll('[data-yes]').forEach(x=>x.onclick=()=>{if(done)return;let ok=(x.dataset.yes==='yes')===(guess.id===target.id);const message=ok?'你真棒！这是'+target.name+'！':(guess.id!==target.id?'不对哦，这不是'+guess.name+'，这是'+target.name+'！':'不对哦，这就是'+target.name+'！');$('#fb').textContent=message;speech('feedback',ok?'judgment-right':'judgment-wrong',message);if(ok){done=true}})}else cards(b,A,(a,x)=>{if(done)return;if(a.id===target.id){done=true;x.classList.add('good');const message='找到啦！'+a.name+'在这！';$('#fb').textContent=message;speech('feedback','find-right-'+a.id,message)}else{x.classList.add('bad');const message='这不是'+target.name+'，再找一找吧！';$('#fb').textContent=message;speech('feedback','find-wrong-'+target.id,message)}})};next()}
+function day2(b){
+  // 两节课的十种动物，每轮打乱顺序，全部找完后重新开始。
+  const allAnimals=[
+    {id:'dog',name:'小狗'}, {id:'cat',name:'小猫'},
+    {id:'chick',name:'小鸡'}, {id:'duck',name:'小鸭'},
+    {id:'mouse',name:'小老鼠'}, ...A
+  ];
+  let queue=[],round=0;
+  function draw(){
+    if(queue.length===0){queue=shuffled(allAnimals);round=0;}
+    const animal=queue.pop();round++;
+    const question='请找到'+animal.name+'！';
+    b.innerHTML=`<div class="question" id="q">${question}</div>
+      <div class="actions"><button class="action" id="hear">🔊 听题目</button></div>
+      <img class="bigscene" src="${IMG}farm-all-animal.png" alt="包含十种小动物的农场全景图">
+      <div class="actions"><button class="action secondary" id="switch">下一题 →</button></div>`;
+    b.querySelector('#hear').onclick=()=>speech('questions','find-'+animal.id,question);
+    b.querySelector('#switch').onclick=draw;
+  }
+  draw();
+}
+function day3(b){b.innerHTML='<p class="hint">第一项：数一数本次课的五种动物。</p><div id="countHere"></div><hr style="border:0;border-top:1px solid #e5e9df;margin:25px 0"><h3>第二项：我喜欢……</h3><div id="likeHere"></div>';counting($('#countHere'));like($('#likeHere'))}
+document.addEventListener('click',e=>{let s=e.target.closest('[data-section]');if(s)menu(s.dataset.section);let o=e.target.closest('[data-open]');if(o)openActivity(o.dataset.open)});menu('study');
+
+ document.querySelector('#readInstruction').addEventListener('click',()=>say(document.querySelector('#activityDesc').textContent));
+// ===== 朗读：优先播放预生成的 Edge TTS 音频，找不到则回退浏览器语音 =====
+function fallbackSpeak(text){
+  if(!('speechSynthesis' in window))return;
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang='zh-CN';u.rate=0.83;
+  window.speechSynthesis.speak(u);
+}
+function farmSpeak(text){
+  if(!text)return;
+  const map=window.TTS_AUDIO||{};
+  const src=map[text];
+  if(src){
+    if(audio){audio.pause();audio=null}
+    const a=new Audio(src);
+    audio=a;
+    a.play().catch(()=>fallbackSpeak(text));
+  }else{
+    console.warn('[TTS] 没有预生成音频，回退浏览器语音：', JSON.stringify(text));
+    fallbackSpeak(text);
+  }
+}
+</script>
+<!-- TTS 固定朗读文本：静态标注，供预生成工具扫描；不改变页面展示。 -->
+<div id="tts-fixed-texts" hidden aria-hidden="true">
+  <div data-tts-text="点击动物图片听名称，试着说“这是……”">点击动物图片听名称，试着说“这是……”</div>
+  <div data-tts-text="先听声音，再点击对应的小动物；下一题会换动物">先听声音，再点击对应的小动物；下一题会换动物</div>
+  <div data-tts-text="观看自己放入的视频，学习“小马在跑”“小兔子在跳”">观看自己放入的视频，学习“小马在跑”“小兔子在跳”</div>
+  <div data-tts-text="看一张完整的农场大图，听题目，点击数字作答">看一张完整的农场大图，听题目，点击数字作答</div>
+  <div data-tts-text="选择喜欢的小动物，练习说完整句子">选择喜欢的小动物，练习说完整句子</div>
+  <div data-tts-text="随机听名称找动物；机器人有时会认错">随机听名称找动物；机器人有时会认错</div>
+  <div data-tts-text="在农场大图中找动物、观察身体部位、复习动作">在农场大图中找动物、观察身体部位、复习动作</div>
+  <div data-tts-text="看完整农场图数一数，再说说你喜欢谁">看完整农场图数一数，再说说你喜欢谁</div>
+  <div data-tts-text="再听一听，猜猜是谁呀！">再听一听，猜猜是谁呀！</div>
+  <div data-tts-text="不对哦！再试一次吧！">不对哦！再试一次吧！</div>
+  <div data-tts-text="你最喜欢哪个小动物？">你最喜欢哪个小动物？</div>
+  <div data-tts-text="小马在跑">小马在跑</div>
+  <div data-tts-text="小兔子在跳">小兔子在跳</div>
+</div>
+<script type="application/json" id="tts-texts">
+[
+  "小猪",
+  "这是小猪",
+  "答对了！这是小猪！",
+  "有几只小猪？",
+  "我喜欢小猪",
+  "这是小猪，对吗？",
+  "请找到小猪",
+  "你真棒！这是小猪！",
+  "不对哦，这就是小猪！",
+  "找到啦！小猪在这！",
+  "这不是小猪，再找一找吧！",
+  "小牛",
+  "这是小牛",
+  "答对了！这是小牛！",
+  "有几只小牛？",
+  "我喜欢小牛",
+  "这是小牛，对吗？",
+  "请找到小牛",
+  "你真棒！这是小牛！",
+  "不对哦，这就是小牛！",
+  "找到啦！小牛在这！",
+  "这不是小牛，再找一找吧！",
+  "小羊",
+  "这是小羊",
+  "答对了！这是小羊！",
+  "有几只小羊？",
+  "我喜欢小羊",
+  "这是小羊，对吗？",
+  "请找到小羊",
+  "你真棒！这是小羊！",
+  "不对哦，这就是小羊！",
+  "找到啦！小羊在这！",
+  "这不是小羊，再找一找吧！",
+  "小马",
+  "这是小马",
+  "答对了！这是小马！",
+  "有几匹小马？",
+  "我喜欢小马",
+  "这是小马，对吗？",
+  "请找到小马",
+  "你真棒！这是小马！",
+  "不对哦，这就是小马！",
+  "找到啦！小马在这！",
+  "这不是小马，再找一找吧！",
+  "小兔子",
+  "这是小兔子",
+  "答对了！这是小兔子！",
+  "有几只小兔子？",
+  "我喜欢小兔子",
+  "这是小兔子，对吗？",
+  "请找到小兔子",
+  "你真棒！这是小兔子！",
+  "不对哦，这就是小兔子！",
+  "找到啦！小兔子在这！",
+  "这不是小兔子，再找一找吧！",
+  "答对了！有三只小猪！",
+  "答对了！有两只小牛！",
+  "答对了！有四只小羊！",
+  "答对了！有一匹小马！",
+  "答对了！有两只小兔子！",
+  "不对哦，这不是小猪，这是小牛！",
+  "不对哦，这不是小猪，这是小羊！",
+  "不对哦，这不是小猪，这是小马！",
+  "不对哦，这不是小猪，这是小兔子！",
+  "不对哦，这不是小牛，这是小猪！",
+  "不对哦，这不是小牛，这是小羊！",
+  "不对哦，这不是小牛，这是小马！",
+  "不对哦，这不是小牛，这是小兔子！",
+  "不对哦，这不是小羊，这是小猪！",
+  "不对哦，这不是小羊，这是小牛！",
+  "不对哦，这不是小羊，这是小马！",
+  "不对哦，这不是小羊，这是小兔子！",
+  "不对哦，这不是小马，这是小猪！",
+  "不对哦，这不是小马，这是小牛！",
+  "不对哦，这不是小马，这是小羊！",
+  "不对哦，这不是小马，这是小兔子！",
+  "不对哦，这不是小兔子，这是小猪！",
+  "不对哦，这不是小兔子，这是小牛！",
+  "不对哦，这不是小兔子，这是小羊！",
+  "不对哦，这不是小兔子，这是小马！",
+  "请找到小狗！",
+  "请找到小猫！",
+  "请找到小鸡！",
+  "请找到小鸭！",
+  "请找到小老鼠！",
+  "请找到小猪！",
+  "请找到小牛！",
+  "请找到小羊！",
+  "请找到小马！",
+  "请找到小兔子！"
+]
+</script>
+</body></html>
